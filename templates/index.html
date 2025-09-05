@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sonam Yadav | Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+
+<form action ='/'>
+
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/projects">Projects</a>
+        <a href="/resume">Resume</a>
+        <a href="/contact">Contact</a>
+    </nav>
+    <br><br>
+<!--    <img src="https://www.shutterstock.com/image-photo/programming-language-mobile-development-concept-260nw-2292495081.jpg">-->
+
+    </form>
+{% block content %} <h1>Hi, I'm Sonam Yadav </h1>
+    <p><b>Aspiring Python Backend Developer | Flask | javaScript | ReactJS | MySQL</b></p>{% endblock %}
+
+</body>
+</html>

@@ -1,0 +1,37 @@
+* {
+   margin = 0;
+   padding = 0;
+ }
+body{
+    font-family: Arial, sans-serif;
+    background: lemon;
+    text-align: center;
+    background-image: url("https://tse1.explicit.bing.net/th/id/OIP.ORWpJEFYQySmPW6ad7ll-wHaE8?rs=1&pid=ImgDetMain&o=7&rm=3");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:center;
+    background-size: contain;
+    background-attachment:fixed;
+}
+nav {
+    margin-top: 20px;
+}
+a {
+    text-decoration: none;
+    padding: 10px 12px;
+    margin: 10px 12px;
+    background: darkblue;
+    color: white;
+    border-radius: 5px;
+}
+a:hover {
+    background: skyblue;
+
+}
+a:active {
+  background-color: gray;
+}
+a:focus {
+ background-color: gray;
+}
+
